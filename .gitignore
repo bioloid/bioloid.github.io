@@ -1,0 +1,10 @@
+# Local-only material; not part of the website or the public repo.
+
+# Patent publications and screenshots (contain inventors' addresses).
+patent/
+
+# LaTeX CV source; only the built PDF in assets/pdf/ is published.
+_cv/
+
+# Windows metadata files created when copying from Explorer.
+*:Zone.Identifier
